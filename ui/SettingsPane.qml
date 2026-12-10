@@ -1,6 +1,7 @@
 import QtQuick
 import QtQuick.Controls
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 FocusScope {
@@ -16,8 +17,8 @@ FocusScope {
   property bool showBackButton: false
   property string backTooltip: ""
   property string fontFamily: Style.font.family
-  property color foreground: Color.foreground
-  property color accent: Color.accent
+  property color foreground: Commons.Color.foreground
+  property color accent: Commons.Color.accent
   property bool rightToLeft: false
   property var numberFormatter: function(value) { return String(value) }
 

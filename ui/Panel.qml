@@ -1,6 +1,7 @@
 import QtQuick
 import Quickshell
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "../lib/Model.js" as Model
 
@@ -86,8 +87,8 @@ Panel {
     && viewYear === todayHijri.year && viewMonth === todayHijri.month
   readonly property bool canGoBack: viewYear > minHijriYear || viewMonth > 1
   readonly property bool canGoForward: viewYear < maxHijriYear || viewMonth < 12
-  readonly property color contentForeground: bar ? bar.foreground : Color.foreground
-  readonly property color accentColor: Color.accent
+  readonly property color contentForeground: bar ? bar.foreground : Commons.Color.foreground
+  readonly property color accentColor: Commons.Color.accent
   readonly property color mutedForeground: Util.alpha(contentForeground, 0.72)
   readonly property color faintForeground: Util.alpha(contentForeground, 0.50)
   readonly property color dividerColor: Util.alpha(contentForeground, 0.20)
